@@ -1,4 +1,4 @@
-# Njanga Digital — Plateforme de Social Commerce par Achat Groupé
+# Pindo - Plateforme de Social Commerce par Achat Groupé
 
 ## 0. En-tête
 
